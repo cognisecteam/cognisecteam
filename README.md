@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Cognisec Team</h1>
+  <h1>Cognisec</h1>
   <p><strong>AI and supported digital-asset workflows in one workspace.</strong></p>
   <p>
     <a href="https://cognisec.org">Website</a>
